@@ -2,13 +2,13 @@
 
 Sim Jia Jin
 Github ID: JIAJINSIM
-
+Roles: 
 Lee Jin Yuan
 Github ID: jinyuan98
 
 Chai Yi Heng
 Github ID: UncleHengz
-
+Roles: Team Lead
 Cheryl Tay Ching
 Github ID: cheryl-tc
 
